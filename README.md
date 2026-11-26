@@ -18,7 +18,7 @@
 - 🚀 Shipped **Wanderlust**, a full-stack stay-booking platform — auth, reviews, image uploads, maps, bookings, PDF tickets and an admin panel
 - 🧱 I like building the unglamorous parts properly: sessions, validation, error handling, file uploads
 - 🧮 Done with **data structures and algorithms** in C++
-- 🤖 Currently learning **machine learning** — bringing it together with what I already build on the web
+- 🤖 Currently doing **AI / ML** — bringing it together with what I already build on the web
 - 📫 Reach me at **rarmukeshkumar@gmail.com**
 
 ---
@@ -43,7 +43,7 @@
 
 **Currently learning**
 
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![AI / ML](https://img.shields.io/badge/AI%20%2F%20ML-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
