@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Mukesh 👋</h1>
 
 <p align="center">
-  Full-stack developer from Jaipur, India · BCA final year (2025-26)<br>
+  Full-stack developer from Jaipur, India · BCA graduate, 2026<br>
   I build web applications end to end — and I ship them, not just push them.
 </p>
 
@@ -83,5 +83,5 @@ Everything below is deployed and clickable. Hosted on Render's free tier, so the
 ---
 
 <p align="center">
-  Open to internships and junior full-stack roles. If something here is useful to you, say hello.
+  Open to junior full-stack roles. If something here is useful to you, say hello.
 </p>
